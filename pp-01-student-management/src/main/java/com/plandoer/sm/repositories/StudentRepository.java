@@ -1,4 +1,4 @@
-package com.plandoer.sm.repository;
+package com.plandoer.sm.repositories;
 
 import com.plandoer.sm.domains.Student;
 import org.springframework.data.jpa.repository.JpaRepository;
