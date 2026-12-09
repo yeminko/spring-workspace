@@ -5,6 +5,8 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+import java.util.List;
+
 @Entity
 @Table
 @Getter
@@ -20,6 +22,9 @@ public class Address {
     private String city;
 
     private String state;
-    
+
     private String country;
+
+    @OneToMany(mappedBy = "address")
+    private List<Student> students;
 }
